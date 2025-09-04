@@ -1,0 +1,9 @@
+{
+  "code": 200,
+  "message": "操作成功",
+  "data": {
+    "id": 1,
+    "username": "rjh",
+    "token": "NOTE_TOKEN_1756664592199_1"
+  }
+}

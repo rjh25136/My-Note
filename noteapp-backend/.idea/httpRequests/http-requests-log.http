@@ -1,0 +1,208 @@
+POST http://localhost:8080/chat/summarize
+Content-Type: application/json
+Content-Length: 3554
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+"一、入门基础
+Python 核心特点：简洁易读（print 即可打印）、跨平台、动态类型（变量直接赋值）、生态丰富、解释型（无需编译）。
+环境搭建：官网下 Python（Windows 勾 “Add Python to PATH”），终端输 “python --version” 验证；开发工具选 IDLE（简易）、PyCharm（社区版免费）、VS Code（装 Python 插件）。
+第一个程序：print 打印字符串（单 / 双引号）、数字 / 表达式；注释用 #（单行）或 '''（多行）。
+二、变量与运算符
+变量：自动判类型，常用类型：int（10/-5）、float（3.14）、str（"abc"）、bool（True/False）、None（空）。类型转换用 int ()/float ()/str ()，0 / 空串 / None 转 bool 为 False。
+运算符：算术（+/-/*//%**，// 是整除）；赋值（a=5，a+=3 即 a=a+3）；比较（==/!=/>/< 等，返 bool）；逻辑（and/or/not）。
+三、控制流
+分支：if（条件成立执行）、if-else（二选一）、if-elif-else（多选一），缩进用 4 空格。
+循环：for 遍历序列（字符串 / 列表）或 range（固定次数）；while 按条件执行，需避免无限循环（如 i 自增）。循环控制：break 跳出，continue 跳当前迭代。
+四、核心数据结构
+列表（List）：有序可改，空列表 []/list ()，增 append（尾）/insert（指定位），删 remove（值）/pop（位），改按索引，切片取子列表。
+元组（Tuple）：有序不可改，() 定义（单元素加逗号，如 (5,)），元素为列表可改内部。
+字典（Dict）：键值对（{}），键不可改且唯一（重复覆盖），增改按键赋值，删 del/pop，keys ()/values ()/items () 获键 / 值 / 键值对。
+集合（Set）：无序无重复，空集用 set ()，增 add、删 remove，支持 &（交集）、|（并集）、-（差集）。
+五、函数与模块
+函数：def 定义，含形参和返回值（无 return 返 None）。参数：位置（按序）、关键字（键 = 值）、默认（定义设默认）、不定长（args 元组收位置参，**kwargs 字典收关键字参）。匿名函数 lambda（如 lambda x:xx 求平方）。
+模块：.py 文件（存函数 / 类 / 变量），导入：import 模块名（用加 “模块名.”）、from 模块名 import 指定内容（用不加）；自定义模块写.py 再导入。
+六、面向对象编程
+类（Class）：对象模板，def init(self, 属性) 初始化，实例方法带 self；对象是类的实例。继承：子类 (父类)，super () 调父类构造，子类可增 / 重写方法。
+七、文件操作
+用 open (路径，模式，encoding="utf-8") 打开，模式：r（只读，不存在报错）、w（只写，覆盖 / 新建）、a（追加，新建 / 尾加），二进制用 rb/wb/ab。推荐 with 语句（自动关文件），读取用 read ()（全读）、readline ()（单行）、逐行遍历（大文件适用）。
+八、常用库与学习技巧
+标准库：os（路径 / 目录）、datetime（时间）、random（随机数）、json（JSON 处理）。第三方库（pip install）：numpy（数值）、pandas（数据分析）、requests（网络）、matplotlib（绘图）、flask/django（Web）。
+学习建议：多写代码调试，善用搜索，从简单项目（如通讯录）练；资源看官方文档、《Python 编程：从入门到实践》，练题用 LeetCode / 牛客网。
+总结：核心学习路径：基础语法→数据结构→函数模块→面向对象→实战，多练结合场景学库。"
+
+<> 2025-09-02T215200.400.json
+
+###
+
+POST http://localhost:8080/chat/summarize
+Content-Type: application/json
+Content-Length: 3554
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+"一、入门基础
+Python 核心特点：简洁易读（print 即可打印）、跨平台、动态类型（变量直接赋值）、生态丰富、解释型（无需编译）。
+环境搭建：官网下 Python（Windows 勾 “Add Python to PATH”），终端输 “python --version” 验证；开发工具选 IDLE（简易）、PyCharm（社区版免费）、VS Code（装 Python 插件）。
+第一个程序：print 打印字符串（单 / 双引号）、数字 / 表达式；注释用 #（单行）或 '''（多行）。
+二、变量与运算符
+变量：自动判类型，常用类型：int（10/-5）、float（3.14）、str（"abc"）、bool（True/False）、None（空）。类型转换用 int ()/float ()/str ()，0 / 空串 / None 转 bool 为 False。
+运算符：算术（+/-/*//%**，// 是整除）；赋值（a=5，a+=3 即 a=a+3）；比较（==/!=/>/< 等，返 bool）；逻辑（and/or/not）。
+三、控制流
+分支：if（条件成立执行）、if-else（二选一）、if-elif-else（多选一），缩进用 4 空格。
+循环：for 遍历序列（字符串 / 列表）或 range（固定次数）；while 按条件执行，需避免无限循环（如 i 自增）。循环控制：break 跳出，continue 跳当前迭代。
+四、核心数据结构
+列表（List）：有序可改，空列表 []/list ()，增 append（尾）/insert（指定位），删 remove（值）/pop（位），改按索引，切片取子列表。
+元组（Tuple）：有序不可改，() 定义（单元素加逗号，如 (5,)），元素为列表可改内部。
+字典（Dict）：键值对（{}），键不可改且唯一（重复覆盖），增改按键赋值，删 del/pop，keys ()/values ()/items () 获键 / 值 / 键值对。
+集合（Set）：无序无重复，空集用 set ()，增 add、删 remove，支持 &（交集）、|（并集）、-（差集）。
+五、函数与模块
+函数：def 定义，含形参和返回值（无 return 返 None）。参数：位置（按序）、关键字（键 = 值）、默认（定义设默认）、不定长（args 元组收位置参，**kwargs 字典收关键字参）。匿名函数 lambda（如 lambda x:xx 求平方）。
+模块：.py 文件（存函数 / 类 / 变量），导入：import 模块名（用加 “模块名.”）、from 模块名 import 指定内容（用不加）；自定义模块写.py 再导入。
+六、面向对象编程
+类（Class）：对象模板，def init(self, 属性) 初始化，实例方法带 self；对象是类的实例。继承：子类 (父类)，super () 调父类构造，子类可增 / 重写方法。
+七、文件操作
+用 open (路径，模式，encoding="utf-8") 打开，模式：r（只读，不存在报错）、w（只写，覆盖 / 新建）、a（追加，新建 / 尾加），二进制用 rb/wb/ab。推荐 with 语句（自动关文件），读取用 read ()（全读）、readline ()（单行）、逐行遍历（大文件适用）。
+八、常用库与学习技巧
+标准库：os（路径 / 目录）、datetime（时间）、random（随机数）、json（JSON 处理）。第三方库（pip install）：numpy（数值）、pandas（数据分析）、requests（网络）、matplotlib（绘图）、flask/django（Web）。
+学习建议：多写代码调试，善用搜索，从简单项目（如通讯录）练；资源看官方文档、《Python 编程：从入门到实践》，练题用 LeetCode / 牛客网。
+总结：核心学习路径：基础语法→数据结构→函数模块→面向对象→实战，多练结合场景学库。"
+
+<> 2025-09-02T214055.400.json
+
+###
+
+POST http://localhost:8080/user/register
+Content-Type: application/json
+Content-Length: 47
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "rjh",
+  "password": "123456"
+}
+
+<> 2025-09-01T024818.400.json
+
+###
+
+POST http://localhost:8080/user/login
+Content-Type: application/json
+Content-Length: 47
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "rjh",
+  "password": "123456"
+}
+
+<> 2025-09-01T022312.200.json
+
+###
+
+POST http://localhost:8080/user/register
+Content-Type: application/json
+Content-Length: 47
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "rjh",
+  "password": "123456"
+}
+
+<> 2025-09-01T021104.500.json
+
+###
+
+POST http://localhost:8080/user/register
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-09-01T020941.400.json
+
+###
+
+POST http://localhost:8080/api/user/register
+Content-Type: application/json
+Content-Length: 47
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "rjh",
+  "password": "123456"
+}
+
+<> 2025-09-01T020928.404.json
+
+###
+
+POST http://localhost:8080/api/user/register
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-09-01T020218.400.json
+
+###
+
+POST http://localhost:8080/api/user/register
+Content-Type: application/jsonr
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-09-01T015959.415.json
+
+###
+
+POST http://localhost:8080/api/user/registe
+Content-Type: application/jsonr
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-09-01T015636.405.json
+
+###
+
+POST http://localhost:8080/user/login
+Content-Type: application/json
+Content-Length: 48
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+{
+  "username": "test",
+  "password": "123456"
+}
+
+<> 2025-09-01T015636.404.html
+
+###
+
+POST http://localhost:8080/user/login
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2025.1.4.1
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+content-length: 0
+
+<> 2025-08-31T223309.400.json
+
+###
+

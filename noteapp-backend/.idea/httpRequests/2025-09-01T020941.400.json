@@ -1,0 +1,6 @@
+{
+  "timestamp": "2025-08-31T18:09:41.717+00:00",
+  "status": 400,
+  "error": "Bad Request",
+  "path": "/user/register"
+}

@@ -1,0 +1,188 @@
+noteapp
+├─database.sql
+│  
+├─noteapp-backend
+│  ├─pom.xml
+│  │  
+│  ├─.idea
+│  │      compiler.xml
+│  │      encodings.xml
+│  │      gitignore
+│  │      jarRepositories.xml
+│  │      misc.xml
+│  │      uiDesigner.xml
+│  │      workspace.xml
+│  │      
+│  ├─src
+│  │  └─main
+│  │      ├─java
+│  │      │  └─com
+│  │      │      └─example
+│  │      │          └─project
+│  │      │              │  ProjectApplication.java
+│  │      │              │  
+│  │      │              ├─common
+│  │      │              │  │  Result.java
+│  │      │              │  │  
+│  │      │              │  └─ex
+│  │      │              │          BusinessException.java
+│  │      │              │          
+│  │      │              ├─config
+│  │      │              │      DeepseekConfig.java
+│  │      │              │      SwaggerConfig.java
+│  │      │              │      
+│  │      │              ├─controller
+│  │      │              │      ChatController.java
+│  │      │              │                ├─ChatController
+│  │      │              │                ├─ChatRequest
+│  │      │              │                └─ChatResponse
+│  │      │              │      UserController.java
+│  │      │              │      NotebookController.java
+│  │      │              │      
+│  │      │              ├─dto
+│  │      │              │  ├─form
+│  │      │              │  │      UserCreateForm.java
+│  │      │              │  │      UserLoginForm.java
+│  │      │              │  │      
+│  │      │              │  └─vo
+│  │      │              │          UserLoginVO.java
+│  │      │              │          UserVO.java
+│  │      │              │          
+│  │      │              ├─entity
+│  │      │              │      User.java
+│  │      │              │      Notebook.java
+│  │      │              │      
+│  │      │              ├─mapper
+│  │      │              │      UserMapper.java
+│  │      │              │      NotebookMapper.java
+│  │      │              │      
+│  │      │              └─service
+│  │      │                  │  UserService.java
+│  │      │                  │  NotebookService.java
+│  │      │                  │  DeepseekService.java
+│  │      │                  │  
+│  │      │                  └─impl
+│  │      │                          UserServiceImpl.java
+│  │      │                          NotebookServiceImpl.java
+│  │      │                          
+│  │      └─resources
+│  │              application.yml
+│  │              
+│  └─target
+│      └─classes
+│          │  application.yml
+│          │  
+│          └─com
+│              └─example
+│                  └─project
+│                      │  ProjectApplication.class
+│                      │  
+│                      ├─common
+│                      │  │  Result.class
+│                      │  │  
+│                      │  └─ex
+│                      │          BusinessException.class
+│                      │          
+│                      ├─config
+│                      │      DeepseekConfig.class
+│                      │      SwaggerConfig.class
+│                      │      
+│                      ├─controller
+│                      │      ChatController.class
+│                      │                ├─ChatController
+│                      │                ├─ChatRequest
+│                      │                └─ChatResponse
+│                      │      UserController.class
+│                      │      NotebookController.class
+│                      │      
+│                      ├─dto
+│                      │  ├─form
+│                      │  │      UserCreateForm.class
+│                      │  │      UserLoginForm.class
+│                      │  │      
+│                      │  └─vo
+│                      │          UserLoginVO.class
+│                      │          UserVO.class
+│                      │          
+│                      ├─entity
+│                      │      User.class
+│                      │      Notebook.class
+│                      │      
+│                      ├─mapper
+│                      │      UserMapper.class
+│                      │      NotebookMapper.class
+│                      │      
+│                      └─service
+│                          │  UserService.class
+│                          │  NotebookService.class
+│                          │  DeepseekService.class
+│                          │  
+│                          └─impl
+│                                  UserServiceImpl.class
+│                                  NotebookServiceImpl.class
+│                                  
+└─noteapp-frontend
+    │  .gitignore
+    │  babel.config.js
+    │  jsconfig.json
+    │  package-lock.json
+    │  package.json
+    │  README.md
+    │  test-ai.js
+    │  vue.config.js
+    │  
+    ├─public
+    │      favicon.ico
+    │      index.html
+    │      
+    └─src
+        │  App.vue
+        │  main.js
+        │  
+        ├─assets
+        │  │  logo.png
+        │  │  
+        │  └─07-DOM
+        │      │  dot.html
+        │      │  event-bubble copy.html
+        │      │  event-bubble.html
+        │      │  ex.html
+        │      │  history.html
+        │      │  location-href.html
+        │      │  location.html
+        │      │  randomCode.html
+        │      │  this关键字.html
+        │      │  事件委托.html
+        │      │  倒计时效果.html
+        │      │  停止计时器.html
+        │      │  发送手机验证码.html
+        │      │  实现评论提交和展示.html
+        │      │  标签页内容切换.html
+        │      │  轮播图.html
+        │      │  遍历元素.html
+        │      │  
+        │      └─images
+        │              1.jpg
+        │              2.jpg
+        │              3.jpg
+        │
+        ├─components
+        │      AINoteSummary.vue
+        │      Note.vue
+        │              
+        ├─router
+        │      index.js
+        │      
+        ├─services
+        │      aiService.js
+        │      authService.js
+        │      config.js
+        │      httpClient.js
+        │      noteService.js
+        │      index.js
+        │      utils.js
+        │      
+        └─views
+                Home.vue
+                Login.vue
+                

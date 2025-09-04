@@ -1,0 +1,6 @@
+{
+  "timestamp": "2025-08-31T18:11:04.596+00:00",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/user/register"
+}

@@ -1,0 +1,27 @@
+{
+  "groups": [
+    {
+      "name": "spring.deepseek",
+      "type": "com.example.project.config.DeepseekConfig",
+      "sourceType": "com.example.project.config.DeepseekConfig"
+    }
+  ],
+  "properties": [
+    {
+      "name": "spring.deepseek.api-key",
+      "type": "java.lang.String",
+      "sourceType": "com.example.project.config.DeepseekConfig"
+    },
+    {
+      "name": "spring.deepseek.base-url",
+      "type": "java.lang.String",
+      "sourceType": "com.example.project.config.DeepseekConfig"
+    },
+    {
+      "name": "spring.deepseek.model",
+      "type": "java.lang.String",
+      "sourceType": "com.example.project.config.DeepseekConfig"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,36 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/demo?useSSL=true&serverTimezone=UTC&characterEncoding=utf8
+    username: root
+    password: 712359
+  jackson:
+    serialization:
+      WRITE_DATES_AS_TIMESTAMPS: false
+  # 大模型API配置（Deepseek）
+  deepseek:
+    api-key: a3e45abf-5a3c-4695-8cd4-5ff909598b57  # 替换为实际API密钥
+    base-url: https://ark.cn-beijing.volces.com/api/v3
+    model: deepseek-v3-1-250821
+
+mybatis-plus:
+  mapper-locations: classpath*:mapper/**/*.xml
+  type-aliases-package: com.example.project.entity
+  configuration:
+    map-underscore-to-camel-case: true  # 下划线转驼峰
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl  # 打印SQL日志
+
+server:
+  port: 8080
+  #servlet:
+    #context-path: /api
+
+
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html  # Swagger UI 访问路径
+    tags-sorter: alpha      # 按字母顺序排序标签
+    operations-sorter: alpha # 按字母顺序排序接口
+  api-docs:
+    path: /v3/api-docs      # OpenAPI 文档的 JSON 路径
+  default-produces-media-type: application/json # 默认响应类型
+  default-consumes-media-type: application/json # 默认请求类型
